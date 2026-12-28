@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111820'/%3E%3Cpath d='M8 46L26 20l10 14 7-9 13 21H8z' fill='%23eab95c'/%3E%3C/svg%3E" />
-    <title>Silver Mountain Ranch · Interactive 3D Property Demo</title>
+    <title>Silver Mountain Ranch · Interactive 3D Terrain</title>
     <meta
       name="description"
-      content="Interactive 3D WebGPU terrain, Silver Mountain & Spanish Peaks alpine panorama, official Huerfano County cadastral boundaries, San Isabel National Forest public lands, two on-ranch reservoirs & North Abeyta Creek for Silver Mountain Ranch (15,000± Acres · $26,550,000, Huerfano County, CO) — Prepared for Harrigan Land Company."
+      content="Interactive 3D terrain of Silver Mountain Ranch: 15,000± acres near La Veta, Colorado, from Cuchara Valley grassland up the flank of Silver Mountain. $26,550,000 · Harrigan Land Company."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,10 +15,9 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-D9Yx3HoF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DsMiDU83.css">
-    <script data-goatcounter="https://3dmapshualde.goatcounter.com/count"
-            async src="//gc.zgo.at/count.js"></script>
+    <script data-goatcounter="https://3dmapshualde.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+    <script type="module" crossorigin src="./assets/index-5vvWx3gQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-gXNHhysC.css">
   </head>
   <body>
     <div id="app">
@@ -31,9 +30,9 @@
       <!-- Loading Splash -->
       <div id="loading-overlay">
         <div class="loading-card">
-          <div class="loading-eyebrow">HARRIGAN LAND COMPANY · 3D TERRAIN PREVIEW</div>
+          <div class="loading-eyebrow">HARRIGAN LAND COMPANY · 3D TERRAIN</div>
           <h1 class="loading-title">Silver Mountain Ranch</h1>
-          <p class="loading-sub">Huerfano County, CO · 15,000± Acres · $26,550,000</p>
+          <p class="loading-sub">Huerfano County, Colorado · $26,550,000</p>
           <div class="loading-bar">
             <div id="loading-progress" class="loading-bar-fill"></div>
           </div>
@@ -55,12 +54,18 @@
         <div class="title-row">
           <div>
             <h1 class="property-name">Silver Mountain Ranch</h1>
-            <div class="property-meta">Huerfano County, CO · 15,000± Acres · $26,550,000</div>
+            <div class="property-meta">Huerfano County, Colorado · $26,550,000</div>
           </div>
         </div>
+        <dl class="title-stats">
+          <div><dt>Acres</dt><dd>15,000±</dd></div>
+          <div><dt>Relief</dt><dd>3,213 ft</dd></div>
+          <div><dt>Abeyta Creek</dt><dd>11.8 mi</dd></div>
+          <div><dt>Elevation</dt><dd>6,616–9,829 ft</dd></div>
+        </dl>
         <div class="title-badges">
           <span id="backend-badge" class="badge badge-gpu">WebGPU</span>
-          <span class="badge">USGS 3DEP · CO NAIP · Huerfano County GIS</span>
+          <span class="badge">USGS lidar · September 2023 imagery</span>
           <a
             class="badge badge-link"
             href="https://www.harriganland.com/property/silver-mountain-ranch-colorado/"
@@ -84,22 +89,29 @@
         <div id="panel-body" class="panel-body">
           <!-- Solar & Atmosphere -->
           <section class="panel-section">
-            <div class="section-heading">Solar &amp; Atmosphere</div>
+            <div class="section-heading">Sun &amp; Atmosphere</div>
+
+            <div class="sun-presets">
+              <button class="sun-btn" data-time="7.5" data-az="112">Sunrise</button>
+              <button class="sun-btn" data-time="13" data-az="180">Midday</button>
+              <button class="sun-btn" data-time="18.7" data-az="232">Golden hour</button>
+              <button class="sun-btn" data-time="19.4" data-az="250">Sunset</button>
+            </div>
 
             <div class="control-row">
               <div class="control-label">
                 <span>Solar Time</span>
-                <span id="val-solar-time" class="mono">7:03 PM</span>
+                <span id="val-solar-time" class="mono">6:42 PM</span>
               </div>
-              <input id="ctrl-solar-time" type="range" min="6.0" max="20.5" step="0.05" value="19.05" />
+              <input id="ctrl-solar-time" type="range" min="6.0" max="20.5" step="0.05" value="18.7" />
             </div>
 
             <div class="control-row">
               <div class="control-label">
                 <span>Sun Azimuth</span>
-                <span id="val-solar-azimuth" class="mono">258° W</span>
+                <span id="val-solar-azimuth" class="mono">232° SW</span>
               </div>
-              <input id="ctrl-solar-azimuth" type="range" min="0" max="360" step="1" value="258" />
+              <input id="ctrl-solar-azimuth" type="range" min="0" max="360" step="1" value="232" />
             </div>
 
             <div class="control-row">
@@ -117,10 +129,10 @@
 
             <div class="layer-control">
               <div class="control-label">
-                <span>NAIP Aerial Imagery</span>
-                <span id="val-ortho" class="mono">96%</span>
+                <span>Aerial Imagery (2023)</span>
+                <span id="val-ortho" class="mono">100%</span>
               </div>
-              <input id="ctrl-ortho" type="range" min="0" max="100" step="1" value="96" />
+              <input id="ctrl-ortho" type="range" min="0" max="100" step="1" value="100" />
             </div>
 
             <div class="layer-control">
@@ -128,7 +140,7 @@
                 <label class="toggle-label">
                   <input id="chk-parcel" type="checkbox" checked />
                   <span class="swatch swatch-gold"></span>
-                  <span>3D Parcel Boundary</span>
+                  <span>Ranch Boundary</span>
                 </label>
                 <span id="val-parcel" class="mono">95%</span>
               </div>
@@ -138,35 +150,36 @@
             <div class="layer-control">
               <div class="layer-head">
                 <label class="toggle-label">
-                  <input id="chk-usfs" type="checkbox" checked />
-                  <span class="swatch swatch-usfs"></span>
-                  <span>San Isabel NF / BLM / State</span>
-                </label>
-                <span id="val-usfs" class="mono">36%</span>
-              </div>
-              <input id="ctrl-usfs" type="range" min="0" max="100" step="1" value="36" />
-            </div>
-
-            <div class="layer-control">
-              <div class="layer-head">
-                <label class="toggle-label">
                   <input id="chk-forest" type="checkbox" checked />
                   <span class="swatch swatch-pine"></span>
-                  <span>3D Conifer &amp; Aspen Canopy</span>
+                  <span>Trees</span>
                 </label>
                 <span id="val-forest" class="mono">100%</span>
               </div>
               <input id="ctrl-forest" type="range" min="0" max="100" step="1" value="100" />
             </div>
 
+            <div class="layer-control">
+              <div class="layer-head">
+                <label class="toggle-label">
+                  <input id="chk-public" type="checkbox" checked />
+                  <span class="swatch swatch-usfs"></span>
+                  <span>Public Land</span>
+                </label>
+                <span id="val-public" class="mono">20%</span>
+              </div>
+              <input id="ctrl-public" type="range" min="0" max="100" step="1" value="20" />
+              <div class="layer-key"><i style="background:#3f9a56"></i>Forest <i style="background:#d3a63a"></i>BLM <i style="background:#4a8fd0"></i>State</div>
+            </div>
+
             <div class="chip-toggles">
               <label class="chip-toggle">
                 <input id="chk-hydro" type="checkbox" checked />
-                <span>Reservoirs &amp; Abeyta Creek</span>
+                <span>Creeks &amp; Ponds</span>
               </label>
               <label class="chip-toggle">
                 <input id="chk-roads" type="checkbox" checked />
-                <span>US-160 / CO-12 &amp; Roads</span>
+                <span>Roads</span>
               </label>
               <label class="chip-toggle">
                 <input id="chk-labels" type="checkbox" checked />
@@ -230,22 +243,26 @@
       <!-- Subtle Click Hint Pill (dismissed once user inspects terrain) -->
       <div id="inspect-hint" class="hud-hint">
         <span class="hint-dot"></span>
-        <span>Click terrain to inspect elevation, slope &amp; Colorado habitat</span>
+        <span>Click terrain to inspect elevation, slope &amp; habitat</span>
       </div>
+
+      <div id="preset-caption" class="preset-caption" aria-live="polite"></div>
 
       <!-- Bottom-Center Camera Presets -->
       <nav class="hud-presets" aria-label="Camera viewpoints">
-        <button class="preset-btn active" data-preset="overview">Overview</button>
-        <button class="preset-btn" data-preset="valley">Reservoirs &amp; Cuchara Valley</button>
-        <button class="preset-btn" data-preset="peaks">High Country &amp; Spanish Peaks</button>
-        <button class="preset-btn" data-preset="drone">Top-Down Drone</button>
+        <button class="preset-btn active" data-preset="overview">Ranch Overview</button>
+        <button class="preset-btn" data-preset="arena">Riding Arena</button>
+        <button class="preset-btn" data-preset="hq">Headquarters</button>
+        <button class="preset-btn" data-preset="creek">Abeyta Creek</button>
+        <button class="preset-btn" data-preset="mountain">Silver Mountain</button>
+        <button class="preset-btn" data-preset="drone">Top-Down</button>
       </nav>
 
       <!-- Discreet Broker Footer -->
       <footer class="hud-footer">
-        <span>Interactive 3D Property Demo · Prepared for Harrigan Land Company</span>
+        <span>Listed by Harrigan Land Company · Boundary from Huerfano County parcels, not a survey</span>
         <span class="footer-sep">·</span>
-        <span class="footer-sources">USGS 3DEP DEM · CO NAIP · NLCD 2021 · Huerfano County GIS · USFS / BLM / CO State · USGS NHD · FEMA Structures</span>
+        <span class="footer-sources">USGS 3DEP lidar, NHD · USDA NAIP · Copernicus Sentinel-2 · LANDFIRE · BLM · FEMA · © OpenStreetMap contributors</span>
       </footer>
 
       <!-- Toast Notification -->

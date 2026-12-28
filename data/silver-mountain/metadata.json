@@ -1,161 +1,187 @@
 {
-  "property": {
-    "name": "Silver Mountain Ranch",
-    "subtitle": "Huerfano County, CO \u00b7 15,000\u00b1 Acres \u00b7 $26,550,000",
-    "address": "11850 County Road 520, La Veta, CO 81055",
-    "acres": 15000,
-    "acresLabel": "15,000\u00b1 Deeded Acres",
-    "price": "$26,550,000",
-    "county": "Huerfano County, Colorado",
-    "brokerage": "Harrigan Land Company",
-    "brokerName": "Harrigan Land Team",
-    "listingUrl": "https://www.harriganland.com/property/silver-mountain-ranch-colorado/",
-    "elevationRangeFt": [
-      6644,
-      10431
-    ],
-    "highestPeakFt": 13431,
-    "parcelsCount": 51,
-    "usfsDistanceMiles": 4.73,
-    "sharedPublicBorderMiles": 10.1
+ "property": {
+  "name": "Silver Mountain Ranch",
+  "acres": 15000,
+  "price": "$26,550,000",
+  "county": "Huerfano County, Colorado",
+  "brokerage": "Harrigan Land Company",
+  "listingUrl": "https://www.harriganland.com/property/silver-mountain-ranch-colorado/",
+  "elevationRangeFt": [
+   6616,
+   9829
+  ],
+  "creekMiles": 11.8,
+  "gisAcres": 15160,
+  "parcelsCount": 53
+ },
+ "origin": {
+  "lon": -105.034767,
+  "lat": 37.576312,
+  "mPerDegLon": 88335.4618878393,
+  "mPerDegLat": 110989.50235279818,
+  "baseElevationM": 2016.69
+ },
+ "inner": {
+  "minE": -10080.0,
+  "maxE": 10080.0,
+  "minN": -5040.0,
+  "maxN": 5040.0,
+  "nx": 2017,
+  "nz": 1009,
+  "step": 10.0,
+  "minElevM": 2006.7216796875,
+  "maxElevM": 3526.942138671875
+ },
+ "outer": {
+  "minE": -43200.0,
+  "maxE": 43200.0,
+  "minN": -43200.0,
+  "maxN": 43200.0,
+  "nx": 1081,
+  "nz": 1081,
+  "step": 80.0,
+  "minElevM": 1570.4346923828125,
+  "maxElevM": 4354.529296875,
+  "holeCol0": 414,
+  "holeCol1": 666,
+  "holeRow0": 477,
+  "holeRow1": 603
+ },
+ "insets": [
+  {
+   "e": 1330.0,
+   "n": -1060.0,
+   "half": 614.4
   },
-  "origin": {
-    "lon": -105.034767,
-    "lat": 37.576312,
-    "mPerDegLon": 88335.4618878393,
-    "mPerDegLat": 110989.50235279818,
-    "baseElevationM": 2223.79
-  },
-  "inner": {
-    "minE": -11520.0,
-    "maxE": 11520.0,
-    "minN": -11520.0,
-    "maxN": 11520.0,
-    "nx": 769,
-    "nz": 769,
-    "step": 30.0,
-    "minElevM": 1923.121,
-    "maxElevM": 3518.257
-  },
-  "outer": {
-    "minE": -32640.0,
-    "maxE": 28800.0,
-    "minN": -34560.0,
-    "maxN": 24960.0,
-    "nx": 513,
-    "nz": 497,
-    "step": 120.0,
-    "minElevM": 1684.618,
-    "maxElevM": 4093.664,
-    "holeCol0": 176,
-    "holeCol1": 368,
-    "holeRow0": 112,
-    "holeRow1": 304
-  },
-  "chm": {
-    "size": 512,
-    "maxHeightM": 40.0
-  },
-  "stats": {
-    "treeCount": 17216,
-    "hydroSegments": 657,
-    "roadsCount": 687,
-    "buildingsCount": 311
-  },
-  "qualityAudit": {
-    "totalTrees": 17216,
-    "nhdWaterbodiesChecked": 1815,
-    "nhdAreasChecked": 39,
-    "osmWaterPolysChecked": 89,
-    "coreFlowlinesChecked": 845,
-    "roofsChecked": 2595,
-    "treesInNhdWaterbodies": 0,
-    "treesInNhdAreas": 0,
-    "treesInOsmWater": 0,
-    "treesInBufferedWater": 0,
-    "treesInNlcdOpenWater": 0,
-    "treesInNaipWater": 0,
-    "treesOnRoofs": 0
-  },
-  "anchors": {
-    "usfsBorder": [
-      -7529.1,
-      -14019.3
-    ],
-    "headquarters": [
-      4893.4,
-      -1026.7
-    ],
-    "highCountry": [
-      -6120.0,
-      3240.0
-    ],
-    "silverMountain": [
-      -6060.0,
-      3510.0,
-      10460
-    ],
-    "mountMestas": [
-      -9960.0,
-      600.0,
-      11543
-    ],
-    "westSpanishPeak": [
-      3600.0,
-      -18720.0,
-      13431
-    ],
-    "eastSpanishPeak": [
-      10080.0,
-      -17160.0,
-      12530
-    ],
-    "sheepMountain": [
-      -19200.0,
-      5280.0,
-      11136
-    ],
-    "roughMountain": [
-      -8070.0,
-      -840.0,
-      8748
-    ],
-    "northReservoir": [
-      2631.2,
-      29.1
-    ],
-    "southReservoir": [
-      5093.3,
-      -1917.7
-    ],
-    "northAbeytaCreek": [
-      1437.0,
-      131.9
-    ],
-    "volcanicDikes": [
-      -1433.9,
-      -12576.4
-    ],
-    "laVetaTown": [
-      2382.1,
-      -7914.9
-    ],
-    "cucharaTown": [
-      -5788.9,
-      -21877.4
-    ],
-    "walsenburgTown": [
-      22478.5,
-      5315.1
-    ]
-  },
-  "sources": [
-    "USGS 3DEP Bare-Earth DEM (CO_Eastern_South_Priority2_2018 QL2 LiDAR \u2014 30m Hero Core + 120m Spanish Peaks / Sangre de Cristo Panorama)",
-    "USDA / USGS NAIP Aerial Orthoimagery (4096px Hero Core + 3072px Panorama, Huerfano County, CO)",
-    "MRLC NLCD 2021 Tree Canopy Cover & Land Cover (Pinyon-Juniper / Spruce-Fir / Quaking Aspen / Open Water)",
-    "Huerfano County, CO Official Cadastral Parcel GIS (15,000\u00b1 Deeded Acres)",
-    "BLM Surface Management Agency (San Isabel National Forest / USFS, BLM & Colorado State Land)",
-    "USGS NHD High-Resolution Hydrography & OSM Water (North Abeyta Creek, Cucharas River & Two On-Ranch Reservoirs)",
-    "FEMA / ORNL USA Structures Building Footprints (38,000 sq ft Indoor Riding Arena & Ranch Headquarters)"
+  {
+   "e": 4960.0,
+   "n": -1100.0,
+   "half": 614.4
+  }
+ ],
+ "chm": {
+  "nx": 2016,
+  "nz": 1008,
+  "maxHeightM": 25.5
+ },
+ "trees": {
+  "coreScale": 0.32,
+  "panoramaScale": 1.0
+ },
+ "stats": {
+  "treeCount": 352701,
+  "hydroSegments": 440,
+  "roadsCount": 534,
+  "buildingsCount": 759
+ },
+ "qualityAudit": {
+  "totalTrees": 352701,
+  "onRanchTrees": 182224,
+  "crownsDetected": 1033583,
+  "pinyonJuniper": 66616,
+  "douglasFirSpruce": 28919,
+  "aspen": 69229,
+  "cottonwood": 8905,
+  "ponderosa": 27809,
+  "gambelOak": 151223,
+  "crownsTouchingRivers": 0,
+  "crownsTouchingCreeks": 0,
+  "crownsTouchingDraws": 0,
+  "crownsTouchingPondsAndReservoirs": 0,
+  "crownsTouchingRoofs": 0,
+  "waterPolygonsChecked": 3570,
+  "streamSegmentsChecked": 440,
+  "roofsChecked": 5789,
+  "evergreenHoldoutAccuracyPct": 92,
+  "deciduousHoldoutAccuracyPct": 90
+ },
+ "anchors": {
+  "headquarters": [
+   1385,
+   -1140
+  ],
+  "arena": [
+   4893.4,
+   -1026.7
+  ],
+  "westReservoir": [
+   -3595,
+   -656
+  ],
+  "highPoint": [
+   -5504.0,
+   3732.0
+  ],
+  "creek": [
+   [
+    -6874.9,
+    1842.0
+   ],
+   [
+    -774.0,
+    -800.2
+   ],
+   [
+    1481.9,
+    -1148.7
+   ],
+   [
+    4962.6,
+    -1763.5
+   ]
+  ],
+  "stockPond": [
+   3077,
+   -2228
+  ],
+  "silverMountain": [
+   -6080,
+   4320,
+   10486
+  ],
+  "mountMestas": [
+   -9840,
+   720,
+   11519
+  ],
+  "westSpanishPeak": [
+   3600,
+   -22240,
+   13544
+  ],
+  "eastSpanishPeak": [
+   10160,
+   -20240,
+   12598
+  ],
+  "blanca": [
+   -39840,
+   160,
+   14287
+  ],
+  "laVeta": [
+   2382,
+   -7915
+  ],
+  "walsenburg": [
+   22478,
+   5315
+  ],
+  "stateSection": [
+   -2350,
+   -730
   ]
+ },
+ "sources": [
+  "USGS 3DEP lidar DEM",
+  "USGS 3DEP lidar canopy height, 2018",
+  "USDA NAIP September 2023, 4-band",
+  "Copernicus Sentinel-2 leaf-off scenes, November 2025 and spring 2026",
+  "LANDFIRE 2023 vegetation types",
+  "USGS NHD, re-traced on lidar",
+  "Huerfano County parcels",
+  "BLM Surface Management Agency",
+  "FEMA / ORNL USA Structures",
+  "OpenStreetMap"
+ ]
 }
